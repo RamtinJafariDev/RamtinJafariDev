@@ -1,4 +1,5 @@
-## Hi there 👋
+## Hi, I'm Ramtin Jafari 👋
+You can call me Jeff, Jeffery, Ramtin, Ramy, Faramarz or ... somehow anything as long as I get that you're addressing me.
 
 <!--
 **RamtinJafariDev/RamtinJafariDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
